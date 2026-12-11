@@ -1,0 +1,5 @@
+# Optional extras for advanced / SOTA modules
+tensorflow>=2.15        # advanced/tf_baseline.py
+kafka-python>=2.0       # streaming/kafka_pipeline.py
+redis>=5.0              # src/cache.py (set REDIS_URL)
+boto3>=1.34             # AWS (S3 model storage)
